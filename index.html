@@ -94,65 +94,71 @@
 }
 @media (orientation:landscape) and (max-height:350px){#shell[data-mode=play][data-controller=on]{--dock:116px}#touchControls .control-icon{font-size:1.2rem}#touchControls button small{font-size:.62rem}}
 
-/* ALF field-service family identity | CSS-only theme, no engine or save changes. */
-:root{--navy:#0d202e;--panel:#162c3d;--steel:#244b63;--blue:#afc6d7;--pale:#f4e8d2;--gold:#d7a963;--muted:#afc6d7;--red:#f28a80;--green:#83e6b4;--paper:#f4e8d2;--parchment:#eedcc0;--rust:#8d512b;--brass:#d7a963;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0d202e}
-body{background:radial-gradient(ellipse at 50% 38%,#244b63,#0d202e 70%);color:var(--paper)}
-#shell{background:#0d202e;box-shadow:0 12px 70px #0009}
-#overlay{background:linear-gradient(115deg,#0d202ef7,#162c3deb 56%,#244b63ce)}
-button:focus-visible,.mini-panel .mini-key:focus-visible{outline:2px solid #d7a963;outline-offset:2px}
-.main-panel{background:linear-gradient(145deg,#f4e8d2,#eedcc0);color:#162c3d;border:1px solid #d7a963;border-top:4px solid #d7a963;border-radius:10px;box-shadow:0 10px 25px #02091066}
-.hero{border:1px solid #d7a963;border-radius:10px;box-shadow:inset 0 0 65px #0d202e88,0 12px 36px #0009}
-.hero:after{background:linear-gradient(0deg,#0d202ef2,transparent 45%),linear-gradient(90deg,#0d202e44,transparent 31%)}
-.hero-label b{color:#f4e8d2}.hero-label span{color:#d7a963}
-.brand{color:#244b63;letter-spacing:.09em}.brand img{border-color:#b48b50;background:#162c3d}
-.title{color:#162c3d;text-shadow:none;letter-spacing:-.035em}.title .big{color:#244b63}
-.tagline{color:#8d512b;letter-spacing:.055em}.muted{color:#29485c}
-.rule{background:linear-gradient(90deg,#8d512b,#d7a96355)}
-.menu-actions button,.button{border-color:#567184;background:#f4e8d2;color:#162c3d;border-radius:7px;box-shadow:0 3px 0 #162c3d22;text-shadow:none;letter-spacing:.035em}
-.menu-actions button.primary,.button.primary{background:#244b63;color:#f4e8d2;border-color:#162c3d;box-shadow:0 3px 0 #162c3d;text-shadow:none}
-.menu-actions button:hover,.button:hover{filter:brightness(1.06);border-color:#8d512b}
-.button.back{background:#e1ceb0;color:#162c3d}.button:disabled,.menu-actions button:disabled{opacity:.52}
-.footer-note{color:#385567}
-.panel{background:linear-gradient(145deg,#f4e8d2,#eedcc0);color:#162c3d;border:1px solid #d7a963;border-top:4px solid #d7a963;border-radius:10px;box-shadow:0 10px 60px #0009}
-.panel h2,.panel h3{color:#162c3d}.panel p{color:#29485c}.panel .eyebrow{color:#8d512b;letter-spacing:.09em}
-.panel .card{background:#f4e8d2;border-color:#9f917e;color:#162c3d;border-radius:7px}.panel .card b{color:#244b63}.panel .card.selected{border-color:#397953;box-shadow:inset 0 0 0 1px #39795355}.panel .card.locked{opacity:.48}
-.panel .stat div{background:#162c3d;border-color:#8d512b;color:#f4e8d2}.panel .stat strong{color:#d7a963}.panel .stat span{color:#afc6d7}
-.panel .report-quote{color:#8d512b!important;border-color:#d7a963}
-.puzzle{background:#0d202e;color:#f4e8d2;border-color:#d7a963}
-.puzzle .switch,.puzzle .digits button{background:linear-gradient(#244b63,#162c3d);color:#f4e8d2;border-color:#afc6d766}.puzzle .switch.on{background:#174b42;border-color:#83e6b4}
-.puzzle .code-display{background:#0d202e;border-color:#afc6d788;color:#f4e8d2}
-#hud{background:linear-gradient(#0d202ef5,#162c3de0,#0d202e00);color:#f4e8d2}
-.hud-left em{color:#d7a963;letter-spacing:.08em}.hud-left span,.hud-centre span{color:#afc6d7}
-.progress{background:#0d202e;border:1px solid #afc6d744}.progress i{background:linear-gradient(90deg,#d7a963,#f4e8d2)}
-.hud-right button{background:#244b63;border-color:#afc6d7;color:#f4e8d2}.hud-right small{color:#afc6d7}#boltHUD,#runHud{color:#d7a963}
-#toast,#actionHint{background:#162c3df2;border-color:#d7a963;color:#f4e8d2}#toast.bad{border-color:#f6a66e;color:#ffe0c7}
-#desktopControls{color:#afc6d7}
-.mini-panel{background:linear-gradient(145deg,#244b63,#0d202e 68%);border-color:#d7a963;border-radius:9px;box-shadow:0 16px 50px #0009,inset 0 0 0 3px #162c3d}
-.mini-top h2,.mini-hint{color:#f4e8d2}.mini-seal,.mini-panel .eyebrow{color:#d7a963;letter-spacing:.08em}.mini-seal b{color:#afc6d7}
-.mini-screen{background:radial-gradient(ellipse at 50% 10%,#244b63,#0d202e 72%);border-color:#afc6d755}.mini-screen.won{border-color:#8efcc6}
-.mini-label,.mini-key-help{color:#afc6d7}.mini-label b,.target{color:#d7a963}
-.mini-key{background:linear-gradient(#244b63,#162c3d);border-color:#afc6d777;color:#f4e8d2;border-radius:6px;box-shadow:0 3px 0 #0d202e}
-.mini-key small{color:#afc6d7}.mini-primary{background:#d7a963;color:#162c3d;border-color:#f4e8d2;box-shadow:0 3px 0 #8d512b}
-.mini-sub{background:#162c3d;color:#afc6d7}.mini-paused{background:#0d202ef5;color:#f4e8d2}
-.mini-progress{border-color:#afc6d744;background:#0d202e}.mini-progress i{background:linear-gradient(90deg,#d7a963,#83e6b4)}
+/* ALF monochrome identity | CSS-only theme, no engine or save changes. */
+:root{--navy:#08090a;--panel:#151719;--steel:#303337;--blue:#c8cacc;--pale:#f3f4f5;--gold:#c8cacc;--muted:#c8cacc;--red:#f28a80;--green:#83e6b4;--paper:#f3f4f5;--parchment:#e4e5e6;--rust:#45494d;--brass:#c8cacc;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#08090a}
+body{background:radial-gradient(ellipse at 50% 38%,#303337,#08090a 70%);color:var(--paper)}
+#shell{background:#08090a;box-shadow:0 12px 70px #0009}
+#overlay{background:linear-gradient(115deg,#08090af7,#151719eb 56%,#303337ce)}
+button:focus-visible,.mini-panel .mini-key:focus-visible{outline:2px solid #c8cacc;outline-offset:2px}
+.main-panel{background:linear-gradient(145deg,#f3f4f5,#e4e5e6);color:#151719;border:1px solid #c8cacc;border-top:4px solid #c8cacc;border-radius:10px;box-shadow:0 10px 25px #08090a66}
+.hero{border:1px solid #c8cacc;border-radius:10px;box-shadow:inset 0 0 65px #08090a88,0 12px 36px #0009}
+.hero:after{background:linear-gradient(0deg,#08090af2,transparent 45%),linear-gradient(90deg,#08090a44,transparent 31%)}
+.hero-label b{color:#f3f4f5}.hero-label span{color:#c8cacc}
+.brand{color:#303337;letter-spacing:.09em}.brand img{border-color:#71767b;background:#151719}
+.title{color:#151719;text-shadow:none;letter-spacing:-.035em}.title .big{color:#303337}
+.tagline{color:#45494d;letter-spacing:.055em}.muted{color:#303337}
+.rule{background:linear-gradient(90deg,#45494d,#c8cacc55)}
+.menu-actions button,.button{border-color:#71767b;background:#f3f4f5;color:#151719;border-radius:7px;box-shadow:0 3px 0 #15171922;text-shadow:none;letter-spacing:.035em}
+.menu-actions button.primary,.button.primary{background:#303337;color:#f3f4f5;border-color:#151719;box-shadow:0 3px 0 #151719;text-shadow:none}
+.menu-actions button:hover,.button:hover{filter:brightness(1.06);border-color:#45494d}
+.button.back{background:#d3d5d7;color:#151719}.button:disabled,.menu-actions button:disabled{opacity:.52}
+.footer-note{color:#45494d}
+.panel{background:linear-gradient(145deg,#f3f4f5,#e4e5e6);color:#151719;border:1px solid #c8cacc;border-top:4px solid #c8cacc;border-radius:10px;box-shadow:0 10px 60px #0009}
+.panel h2,.panel h3{color:#151719}.panel p{color:#303337}.panel .eyebrow{color:#45494d;letter-spacing:.09em}
+.panel .card{background:#f3f4f5;border-color:#a4a6a8;color:#151719;border-radius:7px}.panel .card b{color:#303337}.panel .card.selected{border-color:#397953;box-shadow:inset 0 0 0 1px #39795355}.panel .card.locked{opacity:.48}
+.panel .stat div{background:#151719;border-color:#45494d;color:#f3f4f5}.panel .stat strong{color:#c8cacc}.panel .stat span{color:#c8cacc}
+.panel .report-quote{color:#45494d!important;border-color:#c8cacc}
+.puzzle{background:#08090a;color:#f3f4f5;border-color:#c8cacc}
+.puzzle .switch,.puzzle .digits button{background:linear-gradient(#303337,#151719);color:#f3f4f5;border-color:#c8cacc66}.puzzle .switch.on{background:#174b42;border-color:#83e6b4}
+.puzzle .code-display{background:#08090a;border-color:#c8cacc88;color:#f3f4f5}
+#hud{background:linear-gradient(#08090af5,#151719e0,#08090a00);color:#f3f4f5}
+.hud-left em{color:#c8cacc;letter-spacing:.08em}.hud-left span,.hud-centre span{color:#c8cacc}
+.progress{background:#08090a;border:1px solid #c8cacc44}.progress i{background:linear-gradient(90deg,#c8cacc,#f3f4f5)}
+.hud-right button{background:#303337;border-color:#c8cacc;color:#f3f4f5}.hud-right small{color:#c8cacc}#boltHUD,#runHud{color:#c8cacc}
+#toast,#actionHint{background:#151719f2;border-color:#c8cacc;color:#f3f4f5}#toast.bad{border-color:#f6a66e;color:#ffe0c7}
+#desktopControls{color:#c8cacc}
+.mini-panel{background:linear-gradient(145deg,#303337,#08090a 68%);border-color:#c8cacc;border-radius:9px;box-shadow:0 16px 50px #0009,inset 0 0 0 3px #151719}
+.mini-top h2,.mini-hint{color:#f3f4f5}.mini-seal,.mini-panel .eyebrow{color:#c8cacc;letter-spacing:.08em}.mini-seal b{color:#c8cacc}
+.mini-screen{background:radial-gradient(ellipse at 50% 10%,#303337,#08090a 72%);border-color:#c8cacc55}.mini-screen.won{border-color:#8efcc6}
+.mini-label,.mini-key-help{color:#c8cacc}.mini-label b,.target{color:#c8cacc}
+.mini-key{background:linear-gradient(#303337,#151719);border-color:#c8cacc77;color:#f3f4f5;border-radius:6px;box-shadow:0 3px 0 #08090a}
+.mini-key small{color:#c8cacc}.mini-primary{background:#c8cacc;color:#151719;border-color:#f3f4f5;box-shadow:0 3px 0 #45494d}
+.mini-sub{background:#151719;color:#c8cacc}.mini-paused{background:#08090af5;color:#f3f4f5}
+.mini-progress{border-color:#c8cacc44;background:#08090a}.mini-progress i{background:linear-gradient(90deg,#c8cacc,#83e6b4)}
 /* Functional red/green, timing-zone, packet, circuit and memory state colours remain unchanged. */
-#shell[data-mode=play][data-controller=on] #touchControls{background:linear-gradient(165deg,#244b63,#162c3d 36%,#0d202e);border-top-color:#d7a963;box-shadow:0 -5px 22px #0d202eb8,inset 0 1px 0 #f4e8d244}
-#touchControls .controller-header,#touchControls .controller-caption,#touchControls .controller-hint{color:#afc6d7}
-#touchControls .controller-header b{color:#d7a963}#touchControls #touchPause{background:#162c3d;border-color:#d7a963;color:#f4e8d2}
-#touchControls .move,#touchControls .commands{background:linear-gradient(135deg,#0d202e,#162c3d);border-color:#afc6d755}
-#touchControls .move button,#touchControls .commands button{background:linear-gradient(#244b63,#162c3d);border-color:#afc6d7;color:#f4e8d2}
-#touchControls button small{color:#f4e8d2}
+#shell[data-mode=play][data-controller=on] #touchControls{background:linear-gradient(165deg,#303337,#151719 36%,#08090a);border-top-color:#c8cacc;box-shadow:0 -5px 22px #08090ab8,inset 0 1px 0 #f3f4f544}
+#touchControls .controller-header,#touchControls .controller-caption,#touchControls .controller-hint{color:#c8cacc}
+#touchControls .controller-header b{color:#c8cacc}#touchControls #touchPause{background:#151719;border-color:#c8cacc;color:#f3f4f5}
+#touchControls .move,#touchControls .commands{background:linear-gradient(135deg,#08090a,#151719);border-color:#c8cacc55}
+#touchControls .move button,#touchControls .commands button{background:linear-gradient(#303337,#151719);border-color:#c8cacc;color:#f3f4f5}
+#touchControls button small{color:#f3f4f5}
 #touchControls .commands .control-off{background:linear-gradient(#2d7060,#174b43);border-color:#7ce0ad}
-#touchControls .commands .control-ping{background:linear-gradient(#385571,#244b63);border-color:#afc6d7}
-#touchControls .commands .control-do{background:linear-gradient(#d7a963,#8d512b);border-color:#f4e8d2;color:#0d202e}
-#touchControls .commands .control-do small{color:#f4e8d2;text-shadow:0 1px 2px #162c3d}
-#touchControls .commands .control-jump{background:linear-gradient(#2678a5,#16506e);border-color:#83d9ff}
-#touchControls .move button.active,#touchControls .commands button.active{box-shadow:inset 0 0 0 2px #f4e8d2,0 1px 0 #0d202e,0 0 16px #d7a96399}
-@media (orientation:portrait) and (max-width:680px){#hud{background:linear-gradient(#0d202eed,#0d202e00)}.main-panel{border-top-width:3px}.hero-label{bottom:5%}}
+#touchControls .commands .control-ping{background:linear-gradient(#45494d,#303337);border-color:#c8cacc}
+#touchControls .commands .control-do{background:linear-gradient(#c8cacc,#45494d);border-color:#f3f4f5;color:#08090a}
+#touchControls .commands .control-do small{color:#f3f4f5;text-shadow:0 1px 2px #151719}
+#touchControls .commands .control-jump{background:linear-gradient(#62666b,#303337);border-color:#c8cacc}
+#touchControls .move button.active,#touchControls .commands button.active{box-shadow:inset 0 0 0 2px #f3f4f5,0 1px 0 #08090a,0 0 16px #c8cacc99}
+@media (orientation:portrait) and (max-width:680px){#hud{background:linear-gradient(#08090aed,#08090a00)}.main-panel{border-top-width:3px}.hero-label{bottom:5%}}
 /* Keep main actions above the fold on typical phone portrait screens. */
 @media (orientation:portrait) and (max-width:680px){#overlay .menu{gap:8px}.hero{height:min(25vh,200px);flex-shrink:0}.main-panel{padding:3%}.title{margin:.25em 0 .10em}.rule{margin:.35em 0 .45em}.muted{margin:.25em 0 .7em}.menu-actions{gap:.4em;margin:.15em 0 .5em}.footer-note{line-height:1.3}}
 /* Compact wide-phone Hangar while retaining the complete title, actions and status. */
 @media (max-height:480px) and (orientation:landscape){#overlay .menu{min-height:0}.main-panel{padding:1.8%;border-top-width:3px}.brand{font-size:.54rem;letter-spacing:.06em;gap:.48em}.brand img{width:34px}.title{font-size:clamp(1.05rem,min(3.2vw,7.3vh),2.15rem);line-height:.92;margin:.18em 0 .08em}.title .big{font-size:1.28em}.tagline{font-size:.62rem;line-height:1.15;margin:0 0 .28em}.rule{margin:.25em 0 .45em}.muted{font-size:.63rem;line-height:1.25;margin:.35em 0 .5em}.menu-actions{gap:4px;margin:.15em 0 .45em}.menu-actions button{padding:.42em .45em}.footer-note{font-size:.52rem;line-height:1.25}}
+/* High-contrast focus on light surfaces; semantic game feedback remains distinct. */
+.main-panel button:focus-visible,.panel button:focus-visible{outline-color:#303337}.mini-panel .mini-key:focus-visible,button:focus-visible{outline-color:#f3f4f5}.main-panel button:focus-visible,.panel button:focus-visible{outline-color:#303337}#touchControls .commands .control-do{background:linear-gradient(#c8cacc,#a4a6a8);color:#151719;border-color:#f3f4f5}#touchControls .commands .control-do small{color:#151719;text-shadow:none}
+
+/* Neutral console surfaces only; active, hazard, correct/incorrect and target signals are preserved. */
+.timing-track{background:linear-gradient(90deg,#362c36,#25272a 30%,#25272a 70%,#382a34);border-color:#71767b}.timing-ticks{background:repeating-linear-gradient(90deg,transparent 0%,transparent 9.5%,#71767b66 10%)}.mini-axis{color:#c8cacc}.memory-pad:not(.lit){background:#303337;border-color:#71767b}.packet-field{background:repeating-linear-gradient(90deg,#151719 0,#151719 48px,#303337 49px,#151719 50px);border-color:#71767b}.packet-lane{border-color:#71767b}.lane-label{color:#c8cacc}.packet-targets span:not(.active):not(.done){background:#303337;border-color:#71767b;color:#c8cacc}.packet:not(.capturable){background:#303337;border-color:#71767b;color:#f3f4f5}.circuit-tile:not(.powered){background:#303337}.balance-unit{background:#303337}.balance-unit:not(.safe):not(.selected){border-color:#71767b}.balance-name,.balance-readout{color:#c8cacc}.balance-meter{background:#151719;border-color:#71767b}.balance-unit:not(.safe) .balance-fill{background:linear-gradient(#c8cacc,#71767b)}.node-key:not(.lit){background:#303337}.node-key:not(.lit) .node-light{color:#c8cacc}.pair-card:not(.lit):not(.matched){background:linear-gradient(#303337,#151719);color:#c8cacc}.flight-field{background:radial-gradient(ellipse at center,#303337,#08090a 80%);border-color:#71767b}.flight-grid-bg{background-image:linear-gradient(#71767b28 1px,transparent 1px),linear-gradient(90deg,#71767b28 1px,transparent 1px)}.tutorial-field{background:repeating-linear-gradient(90deg,#303337 0,#303337 56px,#151719 57px,#151719 59px);border-color:#71767b}.tutorial-mat{background:repeating-linear-gradient(90deg,#303337 0,#303337 35px,#151719 35px,#151719 38px);border-top-color:#c8cacc}.tutorial-console{background:#303337;border-color:#71767b;color:#c8cacc}
+
 </style>
 </head>
 <body>
